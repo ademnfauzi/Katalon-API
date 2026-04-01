@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Weather_Forecast_Jakarta_Selatan</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e9bdf5ae-2fcf-4cb8-8c06-7ca519f425d6</testCaseGuid>
+</TestCaseEntity>
